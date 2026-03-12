@@ -1,0 +1,5 @@
+countrycode,countryname,adminone,adminlevel,date,datatype,indicator name,population,prevalence
+BFA,Burkina Faso,,national,2023-12-04,SURVEY,fcs,11042420,0.559066648365972
+BFA,Burkina Faso,,national,2023-12-04,SURVEY,rcsi,2652720,0.13430456048152134
+BFA,Burkina Faso,,national,2023-12-04,SURVEY,health access,4308847,0.28323469398155426
+BFA,Burkina Faso,,national,2023-12-04,SURVEY,market access,4447932,0.22519436551784308

@@ -1,0 +1,5 @@
+countrycode,countryname,adminone,adminlevel,date,datatype,indicator name,population,prevalence
+CAF,Central African Republic,,national,2024-02-19,MIXED,fcs,1843117,0.394978075072358
+CAF,Central African Republic,,national,2024-02-19,MIXED,rcsi,1803038,0.38638918664540256
+CAF,Central African Republic,,national,2024-02-19,MIXED,health access,1777993,0.7059699113444274
+CAF,Central African Republic,,national,2024-02-19,MIXED,market access,2479545,0.7166029216175771

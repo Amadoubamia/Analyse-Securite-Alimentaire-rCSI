@@ -1,0 +1,19 @@
+
+==========================================================
+RAPPORT D'ANALYSE AUTOMATISÉ - SÉCURITÉ ALIMENTAIRE
+==========================================================
+Analyse comparative du rCSI (Coping Strategies Index)
+
+RÉSULTATS CLÉS :
+----------------
+- Prévalence moyenne au Burkina Faso : 13.4%
+- Prévalence moyenne en RCA : 38.6%
+
+INTERPRÉTATION :
+----------------
+La prévalence du rCSI est plus élevée en République Centrafricaine, 
+ce qui indique un recours plus fréquent à des stratégies de 
+survie alimentaire par rapport au Burkina Faso sur cette période.
+
+Généré par le script Python : report_gen.py
+==========================================================
